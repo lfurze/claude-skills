@@ -13,6 +13,7 @@ Think of them as reusable prompts with deep context: not just "build me a websit
 | Skill | Description |
 |-------|-------------|
 | [astro-website](./astro-website/) | Build multi-page static websites from content (markdown, PDFs, eBooks) using Astro 5, deployed to Cloudflare Pages |
+| [claude-code-video-transcription](./claude-code-video-transcription/) | Analyse video files by extracting timestamped frames and Whisper transcripts, then producing structured analysis documents |
 
 ## How to Install a Skill
 
@@ -27,9 +28,13 @@ git clone https://github.com/lfurze/claude-skills.git
 ln -s "$(pwd)/claude-skills/astro-website" ~/.claude/skills/astro-website
 ```
 
+Some skills require a specific folder name — check the skill's own README for details. For example, `claude-code-video-transcription` must be installed as `~/.claude/skills/video-analyse/`.
+
 Each skill folder contains:
 - `SKILL.md` — the main skill definition (instructions, workflow, architecture)
-- `references/` — supporting files the skill reads during execution (design tokens, component patterns, templates)
+- `references/` — (optional) supporting files the skill reads during execution (design tokens, component patterns, templates)
+
+Some skills also include scripts and dependencies (e.g. Python scripts, `requirements.txt`).
 
 ## Customisation
 
