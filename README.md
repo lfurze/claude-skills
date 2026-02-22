@@ -13,6 +13,7 @@ Think of them as reusable prompts with deep context: not just "build me a websit
 | Skill | Description |
 |-------|-------------|
 | [astro-website](./astro-website/) | Build multi-page static websites from content (markdown, PDFs, eBooks) using Astro 5, deployed to Cloudflare Pages |
+| [book-editor](./book-editor/) | Professional book and manuscript editing with Word track changes — multi-pass editing (structural, line, copy, polish) for `.docx` files |
 | [claude-code-video-transcription](./claude-code-video-transcription/) | Analyse video files by extracting timestamped frames and Whisper transcripts, then producing structured analysis documents |
 
 ## How to Install a Skill
